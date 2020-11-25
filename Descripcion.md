@@ -18,6 +18,7 @@ servidor debe responder todas las solicitudes HTTP, y si no encuentra la página
 debe hacerlo con un mensaje de error.
 
 
+> # Consideraciones Importantes
 Es importante tener en consideración que ni el servidor ni el cliente recuerdan las
 comunicaciones anteriores cuando utilizan HTTP. Por lo que, por ejemplo, el servidor no
 puede recordar una contraseña que ingresó o recordar su prog
@@ -29,7 +30,7 @@ las comunicaciones de forma encriptada utilizando SSL
 
 
 
-Requerimientos
+> # Requerimientos
 Desarrollar un servidor web utilizando Java como lenguaje de programación que utilice los
 protocolos HTTP y HTTPS. El contenido que servirá de forma prioritaria será HTML,
 imágenes y CSS, y deberá permitir navegar en sitio simple, manteniendo el estado de la
