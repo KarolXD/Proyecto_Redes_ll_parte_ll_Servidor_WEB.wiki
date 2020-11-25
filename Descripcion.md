@@ -1,5 +1,5 @@
 
-Descripción
+> # Descripción
 Un servidor web es un programa que almacena, procesa y entrega páginas web a los
 usuarios que las solicitan
 (ver figura 1)
@@ -7,6 +7,7 @@ usuarios que las solicitan
 transferencia de hipertexto (HTTP) y HTTP Seguro (HTTPS). Las páginas web pueden estar
 formadas por contenido estático que incluye documentos HTML, imágenes y hojas de estilo
 
+> # Reglas
 
 Las reglas de HTTP son claras HTTP sobre la forma cómo se comunican un cliente y
 un servidor. Por lo que debe tener en cuenta que solo los clientes pueden realizar solicitudes
