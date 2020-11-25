@@ -1,6 +1,6 @@
 `Universidad de Costa Rica`
 
-`Redes y Comunicación de Datos`
+`Redes en los Negocios
 
 **Elaborado por:**
 1. Jahanel Rivera Barboza
