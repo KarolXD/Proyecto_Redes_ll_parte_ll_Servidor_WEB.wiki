@@ -45,9 +45,17 @@ Como vemos a continuación
 
 ### Figura 1.5
 
-![](https://github.com/KarolXD/Proyecto_Redes_ll_parte_ll_Servidor_WEB/blob/main/img/imagen7.PNG)
+![](https://github.com/KarolXD/Proyecto_Redes_ll_parte_ll_Servidor_WEB/blob/main/img/Imagen6.PNG)
 
 
+
+Una vez efectuado, la acción anterior Figura 1.5, se mostrará la siguiente pantalla.
+
+Como vemos a continuación
+
+### Figura 1.6
+
+![](https://github.com/KarolXD/Proyecto_Redes_ll_parte_ll_Servidor_WEB/blob/main/img/Imagen7.PNG)
 
 
 
