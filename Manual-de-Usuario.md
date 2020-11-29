@@ -27,12 +27,12 @@ Como vemos a continuación:
 
 
 En caso de no existir la página solicitada, se nos mostrará un 404, no que quiere decir, es que la página solicitada ha sido encontrada, como lo vemos
-acontinuación
+a continuación
 
 # Figura 1.4
 
 
-![](https://github.com/KarolXD/Proyecto_Redes_ll_parte_ll_Servidor_WEB/blob/main/img/Imagen3.PNG)
+![](https://github.com/KarolXD/Proyecto_Redes_ll_parte_ll_Servidor_WEB/blob/main/img/nofound.PNG)
 
 
 
