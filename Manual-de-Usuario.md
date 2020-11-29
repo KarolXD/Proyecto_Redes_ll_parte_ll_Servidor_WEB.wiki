@@ -3,7 +3,8 @@
 www.localhost:8080
 
 Como vemos a continuación:
-Figura 1.1
+
+# Figura 1.1
 
 ![](https://github.com/KarolXD/Proyecto_Redes_ll_parte_ll_Servidor_WEB/blob/main/img/Imagen1.PNG)
 
@@ -11,7 +12,8 @@ Figura 1.1
 * Una vez escrito el comando anterior, se mostrará la siguiente vista:
 
 Como vemos a continuación:
-Figura 1.2
+
+# Figura 1.2
 
 ![](https://github.com/KarolXD/Proyecto_Redes_ll_parte_ll_Servidor_WEB/blob/main/img/Imagen2.PNG)
 
