@@ -35,4 +35,21 @@ a continuación
 ![](https://github.com/KarolXD/Proyecto_Redes_ll_parte_ll_Servidor_WEB/blob/main/img/nofound.PNG)
 
 
+* Nota: Las instrucciones anteriores, son demostraciones utilizando el protocolo no seguro HTTP.
+
+
+A continuación, para   ejecutar el protocolo https, se realiza de la siguiente forma:
+Utilizando el puerto 900, se escribe en el navegador el siguiente comando: https://localhost:9000/
+
+Como vemos a continuación
+
+### Figura 1.5
+
+![](https://github.com/KarolXD/Proyecto_Redes_ll_parte_ll_Servidor_WEB/blob/main/img/imagen7.PNG)
+
+
+
+
+
+
 
